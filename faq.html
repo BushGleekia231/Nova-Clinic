@@ -1,0 +1,126 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaCare Medical Center</title>
+  <link href="clinic logo.png" rel="icon">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  
+  <!-- Animate.css for animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <style>
+    body {
+      padding-top: 70px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar - Appears on all pages -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="bi bi-hospital"></i> NovaCare Medical Center</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="appointments.html">Appointments</a></li>
+          <li class="nav-item"><a class="nav-link" href="branches.html">Branches</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home Page Content -->
+  <header class="bg-light text-center py-5">
+    <div class="container">
+      <h1 class="display-4">Welcome to NovaCare Medical Center</h1>
+      <p class="lead">Your health, our priority. Quality medical care for you and your family.</p>
+    </div>
+  </header>
+
+  <!-- faq.html -->
+<section class="container py-5 animate__animated animate__fadeInUp">
+    <h2 class="text-center mb-4"><i class="bi bi-question-circle-fill text-primary"></i> Frequently Asked Questions</h2>
+    <p class="text-center text-muted mb-5">Here are some of the most common questions our patients ask. If you need more help, feel free to contact us.</p>
+  
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq1">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+            <i class="bi bi-clock-history text-primary me-2"></i> What are your operating hours?
+          </button>
+        </h2>
+        <div id="collapse1" class="accordion-collapse collapse show">
+          <div class="accordion-body">
+            We are open Monday through Saturday from 8:00 AM to 6:00 PM. Emergency services are available 24/7 at our Main Branch.
+          </div>
+        </div>
+      </div>
+  
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+            <i class="bi bi-person-check-fill text-success me-2"></i> Do you accept walk-in patients?
+          </button>
+        </h2>
+        <div id="collapse2" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Yes, walk-ins are accepted, but we encourage appointments for faster and more organized service.
+          </div>
+        </div>
+      </div>
+  
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+            <i class="bi bi-credit-card-2-front-fill text-warning me-2"></i> What payment methods do you accept?
+          </button>
+        </h2>
+        <div id="collapse3" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            We accept cash, mobile money, credit/debit cards, and most health insurance providers.
+          </div>
+        </div>
+      </div>
+  
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq4">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4">
+            <i class="bi bi-file-medical text-danger me-2"></i> Can I access my medical records online?
+          </button>
+        </h2>
+        <div id="collapse4" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Yes, patients can securely access their records through our patient portal. You will receive login details after registration.
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <div class="text-center mt-5">
+      <img src="https://images.unsplash.com/photo-1588776814852-c090fe69073f?fit=crop&w=900&q=80" alt="Questions" class="img-fluid rounded shadow">
+    </div>
+  </section>
+  
+
+
+  <footer class="bg-primary text-white text-center py-3">
+    <p class="mb-0">&copy; 2025 NovaCare Medical Center. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
